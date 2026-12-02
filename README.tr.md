@@ -14,10 +14,9 @@ Yapay zekâ araştırmaları ve mühendisliğiyle ilgilenen bir bilgisayar mühe
 
 | Repo | Ne yapıyor? |
 | :--- | :--- |
-| [**4DGS Studio**](https://github.com/mehmettahacumurcu/gaussian-splatter) | Tek bir videodan dinamik 4D Gaussian Splatting sahneleri üretmeye yönelik; eğitim hattı, backend ve masaüstü görüntüleyici içeren prototip. |
-| [**YouTuber Clone**](https://github.com/mehmettahacumurcu/youtuber-clone) | Konuşmacı üslubuna yönelik dil modeli uyarlaması, transkript tabanlı RAG ve ses sentezini birleştiren yerel yapay zekâ araştırma uygulaması. |
-| [**X Desktop Feed**](https://github.com/mehmettahacumurcu/x-desktop-feed) | Herkese açık X gönderilerini toplamak, akışları kaydetmek ve konuları yerelde analiz etmek için Python masaüstü uygulaması. |
-| [**RAG PDF Assistant**](https://github.com/mehmettahacumurcu/rag-pdf-asistani) | Çok dilli embedding modelleri, doküman erişimi, Ollama ve Flask backend ile PDF üzerinden soru-cevap uygulaması. |
+| [**4DGS Studio**](https://github.com/mehmettahacumurcu/gaussian-splatter) | Görüntü ve videolardan statik 3B ve dinamik 4B sahne rekonstrüksiyonuna yönelik Gaussian Splatting araştırma ve masaüstü platformu. Geliştirme branch'lerinde yerel ve Colab eğitimi, sahne kompozisyonu, üretken splat araçları ve çekim kapsama analizi de bulunuyor. |
+| [**YouTuber Clone**](https://github.com/mehmettahacumurcu/youtuber-clone) | Konuşmacı üslubuna yönelik dil modeli uyarlaması (QLoRA), transkript temelli bilgi erişimi ve doğrulama, XTTS/RVC ile ses sentezini Windows arayüzünde birleştiren yerel yapay zekâ araştırma uygulaması. |
+| [**X Desktop Feed**](https://github.com/mehmettahacumurcu/x-desktop-feed) | Herkese açık X gönderilerini ve zaman akışı görüntülerini arşivleyen, açık profillerden gönderi toplayan, konu ve medya verilerini yerelde işleyen PySide6 masaüstü uygulaması. |
 
 Diğer repolar: [webflyx](https://github.com/mehmettahacumurcu/webflyx) · [megacorp](https://github.com/mehmettahacumurcu/megacorp) — Git alıştırmaları; [appgithubaction](https://github.com/mehmettahacumurcu/appgithubaction) — GitHub Actions denemeleri.
 
