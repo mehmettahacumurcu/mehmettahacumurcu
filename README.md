@@ -14,10 +14,9 @@ I'm a computer engineering student interested in AI research and engineering. I 
 
 | Repository | What it does |
 | :--- | :--- |
-| [**4DGS Studio**](https://github.com/mehmettahacumurcu/gaussian-splatter) | A prototype for reconstructing dynamic 4D Gaussian Splatting scenes from a single video, with a training pipeline, backend and desktop viewer. |
-| [**YouTuber Clone**](https://github.com/mehmettahacumurcu/youtuber-clone) | A local AI research application combining speaker-style language model adaptation, transcript-grounded RAG and speech synthesis. |
-| [**X Desktop Feed**](https://github.com/mehmettahacumurcu/x-desktop-feed) | A Python desktop application for collecting public X posts, saving feeds and analyzing topics locally. |
-| [**RAG PDF Assistant**](https://github.com/mehmettahacumurcu/rag-pdf-asistani) | A PDF question-answering application using multilingual embeddings, document retrieval, Ollama and a Flask backend. |
+| [**4DGS Studio**](https://github.com/mehmettahacumurcu/gaussian-splatter) | A Gaussian Splatting research and desktop platform for static 3D and dynamic 4D reconstruction from images and video. Development branches extend it with local and Colab training, scene composition, generative splat tools, and capture-coverage analysis. |
+| [**YouTuber Clone**](https://github.com/mehmettahacumurcu/youtuber-clone) | A local AI research pipeline for speaker-style language model adaptation (QLoRA), transcript-grounded retrieval and verification, and speech synthesis with XTTS/RVC, integrated through a Windows launcher. |
+| [**X Desktop Feed**](https://github.com/mehmettahacumurcu/x-desktop-feed) | A local PySide6 desktop application for archiving public X posts and timeline snapshots, collecting posts from public profiles, and analyzing topics and media on-device. |
 
 Other repositories: [webflyx](https://github.com/mehmettahacumurcu/webflyx) · [megacorp](https://github.com/mehmettahacumurcu/megacorp) — Git practice; [appgithubaction](https://github.com/mehmettahacumurcu/appgithubaction) — GitHub Actions experiments.
 
