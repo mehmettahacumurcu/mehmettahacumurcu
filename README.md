@@ -17,6 +17,7 @@ I'm a computer engineering student interested in AI research and engineering. I 
 | [**4DGS Studio**](https://github.com/mehmettahacumurcu/gaussian-splatter) | A Gaussian Splatting research and desktop platform for static 3D and dynamic 4D reconstruction from images and video. Development branches extend it with local and Colab training, scene composition, generative splat tools, and capture-coverage analysis. |
 | [**YouTuber Clone**](https://github.com/mehmettahacumurcu/youtuber-clone) | A local AI research pipeline for speaker-style language model adaptation (QLoRA), transcript-grounded retrieval and verification, and speech synthesis with XTTS/RVC, integrated through a Windows launcher. |
 | [**X Desktop Feed**](https://github.com/mehmettahacumurcu/x-desktop-feed) | A local PySide6 desktop application for archiving public X posts and timeline snapshots, collecting posts from public profiles, and analyzing topics and media on-device. |
+| [**Ikiz**](https://github.com/mehmettahacumurcu/ikiz) | A local-network dashboard and MCP server for monitoring Windows PCs, transferring files, and running PowerShell from Claude Code. [English README](https://github.com/mehmettahacumurcu/ikiz/blob/main/README.en.md) |
 
 Other repositories: [webflyx](https://github.com/mehmettahacumurcu/webflyx) · [megacorp](https://github.com/mehmettahacumurcu/megacorp) — Git practice; [appgithubaction](https://github.com/mehmettahacumurcu/appgithubaction) — GitHub Actions experiments.
 
